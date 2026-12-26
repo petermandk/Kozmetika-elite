@@ -21,3 +21,5 @@
 @media(max-width:900px){.site-header.menu-open{background:var(--color-background);backdrop-filter:blur(18px)}.site-header.menu-open .header-inner{background:var(--color-background)}.site-header.menu-open .mobile-nav{background:var(--color-background)}}
 
 @media(max-width:900px){.site-header .brand{padding:12px 0!important;box-sizing:content-box!important}}
+
+.header-social{display:flex;align-items:center;gap:18px}.header-social a{font:600 21px var(--font-body);color:var(--color-text);text-decoration:none;transition:color .25s}.header-social a:hover{color:var(--color-gold)}.mobile-contact{display:flex;flex-direction:column;gap:15px;padding-top:20px;border-top:1px solid rgba(168,134,80,.2)}@media(max-width:900px){.header-social{display:none}.mobile-contact a{font-size:12px!important;letter-spacing:0!important;text-transform:none!important}}

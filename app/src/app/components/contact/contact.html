@@ -3,10 +3,12 @@
     <header class="contact-heading">
       <span class="contact-eyebrow">KONTAKT</span>
       <h2>Tešíme sa na vašu návštevu</h2>
-      <p>Navštívte nás v Leviciach alebo Želiezovciach. Radi vám poradíme s výberom vhodného ošetrenia.</p>
+      <p>Navštívte nás v Leviciach alebo Želiezovciach. <br>
+        Radi vám poradíme s výberom vhodného ošetrenia.</p>
     </header>
 
-    <div class="contact-locations">
+    <div class="contact-form-section">
+      <div class="contact-locations">
       <article class="contact-location">
         <span class="location-label">NAŠA PREVÁDZKA</span>
         <h3>Levice</h3>
@@ -24,12 +26,7 @@
       </article>
     </div>
 
-    <div class="contact-form-section">
-      <div class="form-intro">
-        <span class="contact-eyebrow">NAPÍŠTE NÁM</span>
-        <h3>Máte otázku?</h3>
-        <p>Vyplňte kontaktný formulár a ozveme sa vám čo najskôr.</p>
-      </div>
+    
 
       <form class="contact-form" (submit)="submitForm($event)">
         <input type="checkbox" name="botcheck" class="contact-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -78,5 +75,7 @@
     </div>
   </div>
 </section>
+
+
 
 
