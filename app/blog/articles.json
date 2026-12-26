@@ -1,0 +1,80 @@
+﻿[
+    {
+        "sections":  [
+                         {
+                             "text":  "Pri bežnej starostlivosti sa často uvažuje o intervale približne štyroch až šiestich týždňov. Nie je to však univerzálne pravidlo. Interval závisí od stavu pokožky, typu procedúry a odporúčania odborníka.",
+                             "heading":  "Ako často je vhodné absolvovať ošetrenie?"
+                         },
+                         {
+                             "text":  "Dôležitý je typ pleti, jej citlivosť, aktuálne problémy, vek, domáca starostlivosť aj konkrétne ošetrenie. Niektoré procedúry vyžadujú dlhšie prestávky.",
+                             "heading":  "Čo ovplyvňuje frekvenciu návštev?"
+                         },
+                         {
+                             "text":  "Kvalitné čistenie, hydratácia a ochrana pred UV žiarením sú základom každodennej starostlivosti. Profesionálne ošetrenie ich môže vhodne dopĺňať.",
+                             "heading":  "Stačí iba domáca starostlivosť?"
+                         },
+                         {
+                             "text":  "Ak máte výrazné akné, pretrvávajúce začervenanie, podráždenie alebo iné kožné ťažkosti, je vhodné najskôr konzultovať dermatológa.",
+                             "heading":  "Kedy sa poradiť s odborníkom?"
+                         }
+                     ],
+        "slug":  "ako-casto-chodit-na-kozmetiku",
+        "relatedServiceTitle":  "Klasické kozmetické ošetrenia",
+        "description":  "Zistite, ako často absolvovať profesionálne kozmetické ošetrenie a prečo závisí správny interval od typu a potrieb pleti.",
+        "relatedService":  "../sluzby/klasicke-kozmeticke-osetrenia.html",
+        "title":  "Ako často chodiť na kozmetiku?",
+        "intro":  "Pravidelná kozmetická starostlivosť pomáha udržiavať pleť v dobrom stave. Ideálna frekvencia návštev však nie je pre každého rovnaká."
+    },
+    {
+        "sections":  [
+                         {
+                             "text":  "Suchá, mastná, citlivá alebo problematická pleť môže vyžadovať odlišný prístup. Pred ošetrením je vhodné zhodnotiť jej aktuálny stav.",
+                             "heading":  "Začnite posúdením pleti"
+                         },
+                         {
+                             "text":  "Čistiace ošetrenia sa zameriavajú najmä na nečistoty a povrch pokožky. Hydratačné procedúry podporujú komfort a starostlivosť o kožnú bariéru. Výber závisí od individuálnych potrieb.",
+                             "heading":  "Čistenie alebo hydratácia?"
+                         },
+                         {
+                             "text":  "Prístrojové technológie majú rôzne účely a obmedzenia. Vhodnosť závisí od použitého zariadenia, stavu pleti, kontraindikácií a očakávaní.",
+                             "heading":  "Kedy zvoliť prístrojové ošetrenie?"
+                         },
+                         {
+                             "text":  "Pomáha stanoviť realistické očakávania, vybrať vhodný postup a upozorniť na situácie, keď ošetrenie nie je vhodné.",
+                             "heading":  "Prečo je konzultácia dôležitá?"
+                         }
+                     ],
+        "slug":  "ako-si-vybrat-osetrenie-pleti",
+        "relatedServiceTitle":  "Diagnostika pleti",
+        "description":  "Neviete, ktoré kozmetické ošetrenie je pre vás vhodné? Spoznajte rozdiely medzi čistením, hydratáciou a prístrojovou starostlivosťou.",
+        "relatedService":  "../sluzby/diagnostika-pleti.html",
+        "title":  "Ako si vybrať správne ošetrenie pleti?",
+        "intro":  "Pri výbere ošetrenia nie je najdôležitejší názov procedúry, ale aktuálny stav vašej pokožky a výsledok, ktorý chcete dosiahnuť."
+    },
+    {
+        "sections":  [
+                         {
+                             "text":  "HIFU využíva fokusovanú ultrazvukovú energiu. Konkrétna hĺbka pôsobenia, vhodnosť a očakávané účinky závisia od zariadenia a ošetrovacieho protokolu.",
+                             "heading":  "Čo je HIFU?"
+                         },
+                         {
+                             "text":  "Rádiofrekvenčné ošetrenia využívajú rádiofrekvenčnú energiu na kontrolované pôsobenie tepla v tkanive. Parametre a účinky závisia od použitej technológie.",
+                             "heading":  "Ako funguje rádiofrekvencia?"
+                         },
+                         {
+                             "text":  "Neexistuje jedna najlepšia metóda pre každého. Výber závisí od stavu pokožky, cieľa ošetrenia, zdravotného stavu a kontraindikácií.",
+                             "heading":  "Ktorá metóda je vhodnejšia?"
+                         },
+                         {
+                             "text":  "Reakcie pokožky aj časový priebeh výsledkov sú individuálne. Pred procedúrou sa informujte o možných nežiaducich účinkoch, následnej starostlivosti a realistických očakávaniach.",
+                             "heading":  "Čo očakávať po ošetrení?"
+                         }
+                     ],
+        "slug":  "hifu-alebo-radiofrekvencia",
+        "relatedServiceTitle":  "HIFU lifting",
+        "description":  "Porovnanie HIFU a rádiofrekvenčného liftingu. Zistite, ako fungujú tieto technológie a prečo je dôležitý individuálny výber.",
+        "relatedService":  "../sluzby/hifu-lifting.html",
+        "title":  "HIFU alebo rádiofrekvencia: Aký je rozdiel?",
+        "intro":  "HIFU a rádiofrekvencia patria medzi technológie používané v estetickej starostlivosti. Hoci môžu mať podobné ciele, fungujú odlišným spôsobom."
+    }
+]
