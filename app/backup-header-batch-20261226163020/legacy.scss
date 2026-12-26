@@ -1,0 +1,39 @@
+﻿:host{display:block}
+$bg:#faf7f2;$fg:#302b27;$muted:#766f68;$gold:#a88650;$goldLight:#c7a675;
+.site-header{position:fixed;top:0;left:0;right:0;z-index:1000;background:transparent;transition:background .4s,box-shadow .4s,backdrop-filter .4s;&.scrolled{background:rgba(250,247,242,.94);backdrop-filter:blur(18px);box-shadow:0 2px 20px rgba(0,0,0,.05);.header-inner{min-height:68px}.brand-logo{max-height:48px}}}
+
+.brand{display:inline-flex;align-items:center}.brand-logo{display:block;width:auto;max-width:180px;max-height:62px;object-fit:contain;transition:max-height .4s}
+
+
+.mobile-menu-toggle,.mobile-nav{display:none}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;isolation:isolate}
+.hero-background{position:absolute;inset:0;z-index:-2;background:url("/images/hero.jpg") center/cover no-repeat}
+.hero-overlay{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(250,247,242,.90),rgba(250,247,242,.75) 45%,rgba(250,247,242,.35))}
+.hero-container{width:100%;max-width:1440px;margin:auto;padding:150px 48px 120px}.hero-content{max-width:720px}
+.hero-eyebrow,.section-eyebrow{font:500 11px Poppins,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:$gold;margin-bottom:28px}
+.hero h1{font-family:"DM Serif Display",Georgia,serif;font-size:clamp(52px,5.5vw,88px);font-weight:400;line-height:1.06;letter-spacing:-.025em;color:$fg;margin:0 0 30px}
+.hero-description{max-width:540px;font:400 16px/1.9 Poppins,sans-serif;color:$muted;margin-bottom:38px}
+.hero-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.button{min-height:52px;padding:16px 32px;display:inline-flex;justify-content:center;align-items:center;font:500 12px Poppins,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:background .3s,transform .3s,box-shadow .3s;&:hover{transform:translateY(-2px)}}
+.button-primary{color:white;background:linear-gradient(135deg,$gold,$goldLight);box-shadow:0 8px 25px rgba(168,134,80,.2)}
+.button-outline{color:$fg;border:1px solid rgba(48,43,39,.25);&:hover{background:rgba(255,255,255,.3)}}
+.hero-bottom{position:absolute;bottom:40px;left:50%;width:calc(100% - 96px);max-width:1344px;transform:translateX(-50%);display:flex;justify-content:space-between;gap:24px;span{font:500 10px Poppins,sans-serif;letter-spacing:.12em;color:$muted}}
+.placeholder-section{padding:130px 48px;text-align:center;&.cream{background:#f2ede6}h2{font:400 clamp(36px,4vw,56px) "DM Serif Display",Georgia,serif;color:$fg;margin-bottom:24px}>p:last-child{max-width:620px;margin:auto;font:400 15px/1.8 Poppins,sans-serif;color:$muted}}
+
+@media(max-width:900px){.header-inner{min-height:72px;padding:0 24px}.site-header.scrolled .header-inner{min-height:64px}.brand-logo{max-width:130px;max-height:48px}.desktop-nav{display:none}.mobile-menu-toggle{display:flex;width:44px;height:44px;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:0;background:transparent;cursor:pointer;span{width:24px;height:2px;background:$fg}}.mobile-nav{display:flex;flex-direction:column;gap:20px;padding:28px 24px;background:rgba(250,247,242,.98);backdrop-filter:blur(18px);a{font:500 13px Poppins,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:$fg}.booking-button{color:white}}.hero{min-height:760px}.hero-background{background-position:58% center}.hero-overlay{background:linear-gradient(180deg,rgba(250,247,242,.85),rgba(250,247,242,.65))}.hero-container{padding:140px 24px}.hero h1{font-size:clamp(42px,9vw,60px)}.hero-description{font-size:14px;line-height:1.8}.hero-bottom{bottom:25px;width:calc(100% - 48px);span{font-size:9px}span:nth-child(2){display:none}}.placeholder-section{padding:90px 24px}}
+@media(max-width:480px){.hero-actions{flex-direction:column;align-items:stretch}.button{width:100%}.hero-eyebrow{font-size:10px;line-height:1.8}.hero h1{font-size:44px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+@media(min-width:901px){.brand{flex:0 0 140px;width:140px;height:140px;margin-left:0;transform:none;padding:12px 0;box-sizing:content-box}.brand-logo{display:block;width:140px;height:140px;max-width:none;max-height:none;object-fit:contain;transform:none}.site-header.scrolled .brand{flex-basis:70px;width:70px;height:70px}.site-header.scrolled .brand-logo{width:70px;height:70px;max-height:none}}.site-header{transition:background-color .45s ease,backdrop-filter .45s ease,box-shadow .45s ease}.site-header .header-inner{transition:min-height .45s ease}.site-header .brand,.site-header .brand-logo{transition:width .45s ease,height .45s ease,flex-basis .45s ease}@media(prefers-reduced-motion:reduce){.site-header,.site-header .header-inner,.site-header .brand,.site-header .brand-logo{transition:none!important}}
+
+
+
+@media(min-width:901px){.site-header:not(.scrolled) .brand-logo{transform:scale(.66);transform-origin:left center}}
+
+@media(min-width:901px){.site-header:not(.scrolled) .desktop-nav{transform:translateY(-24px)}}
+
+
+
+
+
+
+

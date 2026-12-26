@@ -1,0 +1,4 @@
+﻿$fg:#302b27;$gold:#a88650;
+.desktop-nav{display:flex;align-items:center;gap:32px;a:not(.booking-button){font-family:Poppins,sans-serif;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:$fg;transition:color .3s;&:hover{color:$gold}}}
+
+.header-inner{max-width:1440px;min-height:90px;margin:auto;padding:0 48px;display:flex;align-items:center;justify-content:space-between;transition:min-height .4s}

@@ -1,0 +1,4 @@
+﻿.site-footer{display:flex;justify-content:space-between;gap:24px;padding:40px 48px;background:$fg;color:rgba(255,255,255,.7);font:400 12px var(--font-body)}
+
+@media(max-width:900px){.site-footer{padding:32px 24px;flex-direction:column;text-align:center}}
+

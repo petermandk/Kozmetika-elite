@@ -1,0 +1,43 @@
+﻿name: Deploy Kozmetika Elite
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Install dependencies
+        working-directory: app
+        run: npm ci
+      - name: Build Angular
+        working-directory: app
+        run: npx ng build --configuration production --base-href /Kozmetika-elite/
+      - name: Prepare GitHub Pages assets
+        shell: bash
+        run: |
+          node -e 'const fs=require("fs"),path=require("path");const root="app/dist";function walk(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,e.name);if(e.isDirectory())walk(p);else if(/\.(html|js|css)$/.test(e.name)){let s=fs.readFileSync(p,"utf8");s=s.replace(/\/images\//g,"/Kozmetika-elite/images/").replace(/\/sluzby\//g,"/Kozmetika-elite/sluzby/");fs.writeFileSync(p,s)}}}walk(root);'
+          touch "$(find app/dist -name index.html -printf "%h\n" | head -1)/.nojekyll"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: app/dist
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

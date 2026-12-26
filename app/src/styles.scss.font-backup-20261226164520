@@ -1,0 +1,14 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600&display=swap");
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;min-width:320px;background:#faf7f2;color:#302b27;font-family:Poppins,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,textarea{font:inherit}
+a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:2px solid #a88650;outline-offset:4px}
+$gold:#a88650;
+.section-eyebrow{font:500 11px Poppins,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:$gold;margin-bottom:28px}
+
+@media(max-width:900px){.placeholder-section{padding:90px 24px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+:root{--color-background:#faf7f2;--color-text:#302b27;--color-muted:#766f68;--color-gold:#a88650;--color-gold-light:#c7a675;--font-heading:'DM Serif Display',Georgia,serif;--font-body:Poppins,sans-serif;--radius-small:2px;--transition-normal:300ms ease}
