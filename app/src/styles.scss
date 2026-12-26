@@ -35,7 +35,7 @@ $gold:#a88650;
 /* ELITE DESIGN SYSTEM V1 */
 :root{
   --elite-bg-primary:#FAF7F2;
-  --elite-bg-secondary:#F3EEE7;
+  --elite-bg-secondary:#E9DFD2;
   --elite-radius:8px;
   --elite-transition:250ms ease;
 }
@@ -70,4 +70,44 @@ $gold:#a88650;
 @media(prefers-reduced-motion:reduce){
   .booking-button,.hero .button-primary,.contact-form button[type="submit"],.elite-detail-book{transition:none}
   .booking-button:hover,.hero .button-primary:hover,.contact-form button[type="submit"]:hover,.elite-detail-book:hover{transform:none}
+}
+
+/* ELITE SECTION BACKGROUND OVERRIDE */
+.services-section,.gallery-section,.faq-section{background:#E9DFD2!important}
+.about-section,.elite-services,.blog-section,.contact-section{background:#FAF7F2!important}
+
+
+/* ELITE CTA GLASS V1 */
+:root{--elite-button-radius:10px}
+.booking-button,
+.hero .button-primary,
+.hero .button-outline,
+.contact-form button[type="submit"],
+.elite-detail-book,
+.article-cta{
+  border-radius:var(--elite-button-radius)!important;
+  min-height:52px;
+  box-sizing:border-box;
+}
+.hero .button-outline{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:16px 30px;
+  background:rgba(255,255,255,.18)!important;
+  border:1px solid rgba(255,255,255,.55)!important;
+  color:var(--color-text)!important;
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  box-shadow:0 4px 24px rgba(0,0,0,.04);
+  transition:background .25s ease,transform .25s ease,box-shadow .25s ease;
+}
+.hero .button-outline:hover{
+  background:rgba(255,255,255,.32)!important;
+  transform:translateY(-2px);
+  box-shadow:0 8px 28px rgba(0,0,0,.1);
+}
+@media(prefers-reduced-motion:reduce){
+  .hero .button-outline{transition:none}
+  .hero .button-outline:hover{transform:none}
 }

@@ -12,7 +12,7 @@
 @media(max-width:900px){.header-inner{min-height:72px;padding:0 24px}.site-header.scrolled .header-inner{min-height:64px}.brand-logo{max-width:130px;max-height:48px}.desktop-nav{display:none}.mobile-menu-toggle{display:flex;width:44px;height:44px;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:0;background:transparent;cursor:pointer;span{width:24px;height:2px;background:var(--color-text)}}.mobile-nav{display:flex;flex-direction:column;gap:20px;padding:28px 24px;background:rgba(250,247,242,.98);backdrop-filter:blur(18px);a{font:500 13px var(--font-body);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--color-text)}.booking-button{color:white}}}
 @media(min-width:901px){.brand{flex:0 0 140px;width:140px;height:140px;margin-left:0;transform:none;padding:12px 0;box-sizing:content-box}.brand-logo{display:block;width:140px;height:140px;max-width:none;max-height:none;object-fit:contain;transform:none}.site-header.scrolled .brand{flex-basis:70px;width:70px;height:70px}.site-header.scrolled .brand-logo{width:70px;height:70px;max-height:none}}.site-header{transition:background-color .45s ease,backdrop-filter .45s ease,box-shadow .45s ease}.site-header .header-inner{transition:min-height .45s ease}.site-header .brand,.site-header .brand-logo{transition:width .45s ease,height .45s ease,flex-basis .45s ease}@media(prefers-reduced-motion:reduce){.site-header,.site-header .header-inner,.site-header .brand,.site-header .brand-logo{transition:none!important}}
 @media(min-width:901px){.site-header:not(.scrolled) .brand-logo{transform:scale(.66);transform-origin:left center}}
-@media(min-width:901px){.site-header:not(.scrolled) .desktop-nav{transform:translateY(-24px)}}
+@media(min-width:901px){.site-header:not(.scrolled) .desktop-nav,.site-header:not(.scrolled) .header-social{transform:translateY(-24px)}}
 
 
 
@@ -23,3 +23,4 @@
 @media(max-width:900px){.site-header .brand{padding:12px 0!important;box-sizing:content-box!important}}
 
 .header-social{display:flex;align-items:center;gap:18px}.header-social a{font:600 21px var(--font-body);color:var(--color-text);text-decoration:none;transition:color .25s}.header-social a:hover{color:var(--color-gold)}.mobile-contact{display:flex;flex-direction:column;gap:15px;padding-top:20px;border-top:1px solid rgba(168,134,80,.2)}@media(max-width:900px){.header-social{display:none}.mobile-contact a{font-size:12px!important;letter-spacing:0!important;text-transform:none!important}}
+
