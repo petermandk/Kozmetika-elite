@@ -78,3 +78,26 @@
   color: #FFFFFF !important;
   background: rgba(255,255,255,.2) !important;
 }
+
+/* HERO PRIMARY BUTTON HOVER FIX */
+.hero .button-primary,
+.hero .button-primary:hover,
+.hero .button-primary:focus-visible {
+  background: linear-gradient(
+    135deg,
+    var(--color-gold),
+    var(--color-gold-light)
+  ) !important;
+
+  color: #FFFFFF !important;
+  border-color: var(--color-gold) !important;
+}
+
+.hero .button-primary {
+  transition: transform .25s ease, box-shadow .25s ease !important;
+}
+
+.hero .button-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(168,134,80,.3);
+}

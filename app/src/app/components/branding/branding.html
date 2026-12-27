@@ -1,0 +1,136 @@
+<main class="brand-manual">
+  <div class="brand-shell">
+
+    <header class="brand-intro">
+      <span class="brand-eyebrow">KOZMETIKA ELITE / DESIGN SYSTEM</span>
+      <h1>Brand manuál</h1>
+      <p>Vizuálna identita značky Elite Professional Cosmetics.</p>
+      <span class="brand-badge">INTERNÁ VÝVOJOVÁ STRÁNKA</span>
+    </header>
+
+    <section class="brand-section">
+      <h2>01 / Logotypy</h2>
+      <p>Svetlá a tmavá verzia loga. Používajte pôvodné SVG bez deformácie proporcií.</p>
+
+      <div class="brand-logo-grid">
+        <div class="brand-logo-card light">
+          <img src="/images/logo.svg" alt="Tmavé logo Kozmetika Elite">
+          <a href="/images/logo.svg" download="kozmetika-elite-logo.svg">STIAHNUŤ SVG</a>
+        </div>
+
+        <div class="brand-logo-card dark">
+          <img src="/images/logo-light.svg" alt="Svetlé logo Kozmetika Elite">
+          <a href="/images/logo-light.svg" download="kozmetika-elite-logo-light.svg">STIAHNUŤ SVG</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="brand-section">
+      <h2>02 / Farebná paleta</h2>
+      <p>Kliknutím na farebnú vzorku skopírujete jej HEX kód.</p>
+
+      <div class="brand-colors">
+        @for (color of colors; track color.hex) {
+          <button type="button" class="brand-color" (click)="copyColor(color.hex)">
+            <span class="brand-swatch" [style.background]="color.hex"></span>
+            <strong>{{ color.name }}</strong>
+            <code>{{ color.hex }}</code>
+            <small>{{ color.usage }}</small>
+          </button>
+        }
+      </div>
+
+      <p class="brand-feedback" aria-live="polite">
+        @if (copied) {
+          {{ copied === 'Kopírovanie nie je dostupné' ? copied : 'Skopírované: ' + copied }}
+        }
+      </p>
+    </section>
+
+    <section class="brand-section">
+      <h2>03 / Typografia</h2>
+
+      <div class="brand-type-grid">
+        <div class="brand-panel">
+          <span class="brand-eyebrow">NADPISY</span>
+          <h3 class="brand-display">Profesionálna starostlivosť</h3>
+          <p>Aktuálna premenná: Playfair Display, Georgia, serif.</p>
+        </div>
+
+        <div class="brand-panel">
+          <span class="brand-eyebrow">BEŽNÝ TEXT</span>
+          <p class="brand-body-sample">
+            Individuálna kozmetická starostlivosť prispôsobená potrebám pokožky.
+          </p>
+          <p>Poppins, 400 až 600.</p>
+        </div>
+      </div>
+
+      <p class="brand-note">
+        Poznámka: Globálny import načítava DM Serif Display, zatiaľ čo
+        --font-heading používa Playfair Display. Pred definitívnym
+        schválením typografie je vhodné tieto nastavenia zjednotiť.
+      </p>
+    </section>
+
+    <section class="brand-section">
+      <h2>04 / Gradienty</h2>
+
+      <div class="brand-gradient-grid">
+        <div class="brand-gradient gold">
+          <span>ZLATÝ GRADIENT</span>
+          <code>#A88650 → #C7A675</code>
+        </div>
+
+        <div class="brand-gradient dark">
+          <span>TMAVÝ HERO OVERLAY</span>
+          <code>rgba(35,30,25,.88) → transparent</code>
+        </div>
+      </div>
+    </section>
+
+    <section class="brand-section">
+      <h2>05 / Tlačidlá</h2>
+
+      <div class="brand-panel brand-buttons">
+        <button type="button" class="brand-button primary">OBJEDNAŤ SA</button>
+        <button type="button" class="brand-button secondary">OBJAVIŤ OŠETRENIA</button>
+      </div>
+
+      <p>Primárne CTA: zlaté pozadie, biely text, zaoblenie 10 px a jemné nadvihnutie pri hoveri.</p>
+    </section>
+
+    <section class="brand-section">
+      <h2>06 / Karty a rozostupy</h2>
+
+      <div class="brand-card-grid">
+        <div class="brand-example-card">
+          <span class="brand-eyebrow">KOZMETIKA ELITE</span>
+          <h3>Elegantná karta</h3>
+          <p>Jemné orámovanie, teplé pozadie a zaoblené rohy.</p>
+        </div>
+
+        <div class="brand-example-card">
+          <span class="brand-eyebrow">DESIGN SYSTEM</span>
+          <h3>Jednotný vizuál</h3>
+          <p>Opakujúce sa komponenty majú zdieľať rovnaké štýly.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="brand-section">
+      <h2>07 / Komunikácia značky</h2>
+
+      <div class="brand-panel">
+        <p>Texty majú byť vecné, informatívne, elegantné a zrozumiteľné.</p>
+        <p>Opis služby: približne 2 až 3 vety. Vysvetliť účel ošetrenia a možné prínosy bez prehnaných sľubov.</p>
+        <p>Pri odborných a prístrojových ošetreniach používať realistické tvrdenia a rešpektovať individuálne rozdiely.</p>
+      </div>
+    </section>
+
+    <footer class="brand-end">
+      KOZMETIKA ELITE · INTERNÝ VIZUÁLNY MANUÁL
+    </footer>
+
+  </div>
+</main>

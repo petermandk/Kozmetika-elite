@@ -1,3 +1,6 @@
+@if (showBranding) {
+  <app-branding />
+} @else {
 <app-header />
 <main>
   <app-hero />
@@ -13,46 +16,58 @@
 <h2>Rady pre krásnu a zdravú pleť</h2>
 <p>Objavte užitočné informácie o kozmetických ošetreniach a starostlivosti o pokožku.</p>
 </header>
-<div class="blog-grid">
-<article class="blog-card"><span>PORADŇA KRÁSY</span><h3>Ako často chodiť na kozmetiku?</h3><p>Zistite, ako často absolvovať profesionálne kozmetické ošetrenie a prečo závisí správny interval od typu a potrieb pleti.</p><a href="blog/ako-casto-chodit-na-kozmetiku.html">ČÍTAŤ ČLÁNOK →</a></article>
-<article class="blog-card"><span>PORADŇA KRÁSY</span><h3>Ako si vybrať správne ošetrenie pleti?</h3><p>Neviete, ktoré kozmetické ošetrenie je pre vás vhodné? Spoznajte rozdiely medzi čistením, hydratáciou a prístrojovou starostlivosťou.</p><a href="blog/ako-si-vybrat-osetrenie-pleti.html">ČÍTAŤ ČLÁNOK →</a></article>
-<article class="blog-card"><span>PORADŇA KRÁSY</span><h3>HIFU alebo rádiofrekvencia: Aký je rozdiel?</h3><p>Porovnanie HIFU a rádiofrekvenčného liftingu. Zistite, ako fungujú tieto technológie a prečo je dôležitý individuálny výber.</p><a href="blog/hifu-alebo-radiofrekvencia.html">ČÍTAŤ ČLÁNOK →</a></article>
+<div class="blog-carousel">
+<button type="button" class="blog-arrow blog-prev"
+        aria-label="Predchádzajúce články"
+        (click)="scrollBlog(-1)"
+        [disabled]="!canScrollBlogPrev()">
+  ‹
+</button>
+
+<div class="blog-grid blog-carousel-track"
+     #blogTrack
+     (scroll)="updateBlogArrows()">
+<article class="blog-card"><h3>Ako často chodiť na kozmetiku?</h3><p>Zistite, ako často absolvovať profesionálne kozmetické ošetrenie a prečo závisí správny interval od typu a potrieb pleti.</p><a href="blog/ako-casto-chodit-na-kozmetiku.html">ČÍTAŤ ČLÁNOK →</a></article>
+<article class="blog-card"><h3>Ako si vybrať správne ošetrenie pleti?</h3><p>Neviete, ktoré kozmetické ošetrenie je pre vás vhodné? Spoznajte rozdiely medzi čistením, hydratáciou a prístrojovou starostlivosťou.</p><a href="blog/ako-si-vybrat-osetrenie-pleti.html">ČÍTAŤ ČLÁNOK →</a></article>
+<article class="blog-card"><h3>HIFU alebo rádiofrekvencia: Aký je rozdiel?</h3><p>Porovnanie HIFU a rádiofrekvenčného liftingu. Zistite, ako fungujú tieto technológie a prečo je dôležitý individuálny výber.</p><a href="blog/hifu-alebo-radiofrekvencia.html">ČÍTAŤ ČLÁNOK →</a></article>
 <article class="blog-card">
-<span>PORADŇA KRÁSY</span>
 <h3>K&#243;rejsk&#225; kozmetika: Č&#237;m sa odlišuje?</h3>
 <p>Spoznajte princ&#237;py k&#243;rejskej kozmetiky, jej d&#244;raz na hydrat&#225;ciu, ochranu kožnej bari&#233;ry a individu&#225;lnu starostlivosť o pleť.</p>
 <a href="blog/korejska-kozmetika.html">ČÍTAŤ ČLÁNOK →</a>
 </article>
 <article class="blog-card">
-<span>PORADŇA KRÁSY</span>
 <h3>Exoz&#243;my a PDRN v kozmetike</h3>
 <p>Čo s&#250; exoz&#243;my a PDRN, prečo sa o nich hovor&#237; v estetickej starostlivosti a čo je potrebn&#233; vedieť o ich &#250;činnosti a bezpečnosti?</p>
 <a href="blog/exozomy-a-pdrn.html">ČÍTAŤ ČLÁNOK →</a>
 </article>
 <article class="blog-card">
-<span>PORADŇA KRÁSY</span>
 <h3>BioRePeelCl3: Čo očak&#225;vať od ošetrenia?</h3>
 <p>BioRePeelCl3 je chemick&#253; peeling. Zistite, na čo sa použ&#237;va, pre koho m&#244;že byť vhodn&#253; a ako sa starať o pleť po ošetren&#237;.</p>
 <a href="blog/biorepeelcl3-co-ocakavat.html">ČÍTAŤ ČLÁNOK →</a>
 </article>
 <article class="blog-card">
-<span>PORADŇA KRÁSY</span>
 <h3>HIFU lifting: Pre koho je vhodn&#253;?</h3>
 <p>Ako funguje HIFU lifting, na čo sa použ&#237;va a ak&#233; v&#253;sledky možno realisticky očak&#225;vať pri spevňovan&#237; pokožky?</p>
 <a href="blog/hifu-lifting-pre-koho.html">ČÍTAŤ ČLÁNOK →</a>
 </article>
 <article class="blog-card">
-<span>PORADŇA KRÁSY</span>
 <h3>Hydrodermabr&#225;zia alebo klasick&#233; čistenie pleti?</h3>
 <p>Porovnajte hydrodermabr&#225;ziu a klasick&#233; kozmetick&#233; čistenie pleti. Zistite, v čom sa l&#237;šia a kedy m&#244;že byť vhodn&#233; jednotliv&#233; ošetrenie.</p>
 <a href="blog/hydrodermabrazia-alebo-cistenie.html">ČÍTAŤ ČLÁNOK →</a>
 </article>
 <article class="blog-card">
-<span>PORADŇA KRÁSY</span>
 <h3>Darčekov&#233; pouk&#225;žky Kozmetika Elite</h3>
 <p>Darčekov&#225; pouk&#225;žka na kozmetick&#233; ošetrenie v Leviciach alebo Želiezovciach. Zistite, ako vybrať vhodn&#253; darček a kde sa informovať.</p>
 <a href="blog/darcekove-poukazky-kozmetika-elite.html">ČÍTAŤ ČLÁNOK →</a>
 </article>
+</div>
+
+<button type="button" class="blog-arrow blog-next"
+        aria-label="Nasledujúce články"
+        (click)="scrollBlog(1)"
+        [disabled]="!canScrollBlogNext()">
+  ›
+</button>
 </div>
 </div>
 </section>
@@ -60,11 +75,4 @@
   <app-contact />
 </main>
 <app-footer />
-
-
-
-
-
-
-
-
+}

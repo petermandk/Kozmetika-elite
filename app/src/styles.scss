@@ -144,3 +144,137 @@ body:has(.hero-dark) .site-header.scrolled .header-social a {
     filter: none !important;
   }
 }
+
+/* ELITE HEADER UNIFIED HOVER */
+.site-header .desktop-nav a:not(.booking-button) {
+  transition: color .25s ease !important;
+}
+
+.site-header .desktop-nav a:not(.booking-button):hover,
+.site-header .desktop-nav a:not(.booking-button):focus-visible {
+  color: #A88650 !important;
+}
+
+body:has(.hero-dark) .site-header:not(.scrolled) .desktop-nav a:not(.booking-button):hover,
+body:has(.hero-dark) .site-header:not(.scrolled) .desktop-nav a:not(.booking-button):focus-visible {
+  color: #D6B780 !important;
+}
+
+.site-header .header-social a:hover,
+.site-header .header-social a:focus-visible {
+  color: #A88650 !important;
+}
+
+body:has(.hero-dark) .site-header:not(.scrolled) .header-social a:hover,
+body:has(.hero-dark) .site-header:not(.scrolled) .header-social a:focus-visible {
+  color: #D6B780 !important;
+}
+
+/* ELITE STICKY HEADER HOVER FIX */
+body:has(.hero-dark) .site-header.scrolled .desktop-nav a:not(.booking-button):hover,
+body:has(.hero-dark) .site-header.scrolled .desktop-nav a:not(.booking-button):focus-visible {
+  color: #A88650 !important;
+}
+
+body:has(.hero-dark) .site-header.scrolled .header-social a:hover,
+body:has(.hero-dark) .site-header.scrolled .header-social a:focus-visible {
+  color: #A88650 !important;
+}
+/* ELITE BLOG CAROUSEL */
+.blog-carousel {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.blog-carousel-track {
+  display: flex !important;
+  gap: 25px !important;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  flex: 1;
+  min-width: 0;
+  padding: 5px 2px 15px;
+}
+
+.blog-carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.blog-carousel-track .blog-card {
+  flex: 0 0 calc((100% - 50px) / 3);
+  scroll-snap-align: start;
+  min-width: 0;
+}
+
+.blog-arrow {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(168,134,80,.45);
+  border-radius: 50%;
+  background: var(--color-background);
+  color: var(--color-gold);
+  font-size: 26px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background .2s, border-color .2s;
+}
+
+.blog-arrow:hover:not(:disabled) {
+  background: var(--color-gold);
+  color: white;
+}
+
+.blog-arrow:disabled {
+  opacity: .25;
+  cursor: default;
+}
+
+@media(max-width:1000px) {
+  .blog-carousel-track .blog-card {
+    flex-basis: calc((100% - 25px) / 2);
+  }
+}
+
+@media(max-width:600px) {
+  .blog-carousel {
+    gap: 8px;
+  }
+
+  .blog-arrow {
+    flex-basis: 30px;
+    width: 30px;
+    height: 30px;
+    font-size: 22px;
+  }
+
+  .blog-carousel-track .blog-card {
+    flex-basis: 100%;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .blog-carousel-track {
+    scroll-behavior: auto;
+  }
+}
+/* BLOG CAROUSEL EDGE FIX */
+.blog-carousel-track {
+  padding: 8px 12px 18px !important;
+  scroll-padding-left: 12px;
+  scroll-padding-right: 12px;
+}
+
+.blog-carousel-track .blog-card {
+  box-sizing: border-box;
+}
+
+.blog-carousel {
+  overflow: visible;
+}
