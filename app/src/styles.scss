@@ -1,4 +1,4 @@
-﻿@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css");
 @import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600&display=swap");
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -110,4 +110,37 @@ $gold:#a88650;
 @media(prefers-reduced-motion:reduce){
   .hero .button-outline{transition:none}
   .hero .button-outline:hover{transform:none}
+}
+
+/* GLOBAL DARK HERO HEADER */
+body:has(.hero-dark) .site-header:not(.scrolled) .desktop-nav a:not(.booking-button),
+body:has(.hero-dark) .site-header:not(.scrolled) .header-social a {
+  color: #FAF7F2 !important;
+}
+
+body:has(.hero-dark) .site-header:not(.scrolled) .brand-logo {
+  filter: brightness(0) invert(1) !important;
+}
+
+body:has(.hero-dark) .site-header.scrolled .brand-logo {
+  filter: none !important;
+}
+
+body:has(.hero-dark) .site-header.scrolled .desktop-nav a:not(.booking-button),
+body:has(.hero-dark) .site-header.scrolled .header-social a {
+  color: var(--color-text) !important;
+}
+
+@media(max-width:900px) {
+  body:has(.hero-dark) .site-header:not(.scrolled) .mobile-menu-toggle span {
+    background: #FAF7F2 !important;
+  }
+
+  body:has(.hero-dark) .site-header.menu-open .mobile-menu-toggle span {
+    background: var(--color-text) !important;
+  }
+
+  body:has(.hero-dark) .site-header.menu-open .brand-logo {
+    filter: none !important;
+  }
 }

@@ -1,0 +1,30 @@
+<footer class="site-footer"><div class="footer-brand"><img src="/images/logo.svg" alt="Kozmetika Elite" class="footer-logo"></div><div class="footer-contact"><a href="tel:+421918498093">+421 918 498 093</a><a href="mailto:elite.p.cosmetics@gmail.com">elite.p.cosmetics@gmail.com</a></div><div class="footer-social"><a href="https://www.facebook.com/kozmetikaelite/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><a href="https://www.instagram.com/kozmetikaelite" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></div><div class="footer-copy">© Kozmetika Elite. Všetky práva vyhradené.</div><div class="footer-legal-info">
+  <div class="footer-legal-inner">
+    <h3>ÚDAJE O PREVÁDZKOVATEĽOVI</h3>
+
+    <div class="footer-legal-grid">
+      <div>
+        <strong>Elite Professional Cosmetics</strong>
+        <p>Adresa prevádzky: SNP 3, 937 01 Želiezovce</p>
+        <p>Prevádzková doba: Objednávky na tel. č. 0918 498 093</p>
+        <p>Zodpovedná za činnosť prevádzky: Mgr. Brigita Bálintová</p>
+      </div>
+
+      <div>
+        <p>Obchodné meno: TatrasHome, s.r.o.</p>
+        <p>IČO: 50 898 396</p>
+        <p>Sídlo: Záhradná 1081/36, 935 41 Tekovské Lužany</p>
+        <p>Zapísaný: Obchodný register Okresného súdu Nitra,
+          oddiel: Sro, vložka č. 43344/N</p>
+      </div>
+    </div>
+
+    <p class="footer-legal-category">
+      Kategória prevádzky: Kozmetické služby - služby starostlivosti
+      o ľudské telo a úpravy telesného vzhľadu.
+    </p>
+  </div>
+</div>
+</footer>
+
+

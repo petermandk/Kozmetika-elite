@@ -1,4 +1,4 @@
-﻿
+
 .desktop-nav{display:flex;align-items:center;gap:32px;a:not(.booking-button){font-family:var(--font-body);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--color-text);transition:color .3s;&:hover{color:var(--color-gold)}}}
 
 .header-inner{max-width:1440px;min-height:90px;margin:auto;padding:0 48px;display:flex;align-items:center;justify-content:space-between;transition:min-height .4s}
@@ -24,3 +24,54 @@
 
 .header-social{display:flex;align-items:center;gap:18px}.header-social a{font:600 21px var(--font-body);color:var(--color-text);text-decoration:none;transition:color .25s}.header-social a:hover{color:var(--color-gold)}.mobile-contact{display:flex;flex-direction:column;gap:15px;padding-top:20px;border-top:1px solid rgba(168,134,80,.2)}@media(max-width:900px){.header-social{display:none}.mobile-contact a{font-size:12px!important;letter-spacing:0!important;text-transform:none!important}}
 
+/* DARK HERO HEADER CONTRAST */
+body:has(.hero-dark) .site-header:not(.scrolled) .desktop-nav a:not(.booking-button) {
+  color: #FAF7F2 !important;
+}
+
+body:has(.hero-dark) .site-header:not(.scrolled) .header-social a {
+  color: #FAF7F2 !important;
+}
+
+body:has(.hero-dark) .site-header:not(.scrolled) .brand-logo {
+  filter: brightness(0) invert(1);
+}
+
+body:has(.hero-dark) .site-header.scrolled .brand-logo {
+  filter: none;
+}
+
+body:has(.hero-dark) .site-header.scrolled .desktop-nav a:not(.booking-button),
+body:has(.hero-dark) .site-header.scrolled .header-social a {
+  color: var(--color-text) !important;
+}
+
+@media(max-width:900px) {
+  body:has(.hero-dark) .site-header:not(.scrolled) .mobile-menu-toggle span {
+    background: #FAF7F2 !important;
+  }
+
+  body:has(.hero-dark) .site-header.menu-open .mobile-menu-toggle span {
+    background: var(--color-text) !important;
+  }
+
+  body:has(.hero-dark) .site-header.menu-open .brand-logo {
+    filter: none;
+  }
+}
+
+/* ELITE LIGHT LOGO SWITCH */
+:host-context(body:has(.hero-dark)) .site-header:not(.scrolled) .brand-logo {
+  content: url("/images/logo-light.svg");
+  filter: none !important;
+}
+
+:host-context(body:has(.hero-dark)) .site-header.scrolled .brand-logo {
+  content: url("/images/logo.svg");
+  filter: none !important;
+}
+
+:host-context(body:not(:has(.hero-dark))) .brand-logo {
+  content: url("/images/logo.svg");
+  filter: none !important;
+}

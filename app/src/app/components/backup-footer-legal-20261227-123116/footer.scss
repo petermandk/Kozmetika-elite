@@ -1,0 +1,10 @@
+﻿.site-footer{display:flex;justify-content:space-between;gap:24px;padding:40px 48px;background:var(--color-text);color:rgba(255,255,255,.7);font:400 12px var(--font-body)}
+
+@media(max-width:900px){.site-footer{padding:32px 24px;flex-direction:column;text-align:center}}
+
+
+
+.site-footer{align-items:center;flex-wrap:wrap}.footer-brand{font:400 24px var(--font-heading);color:white}.footer-contact{display:flex;flex-direction:column;gap:8px}.footer-contact a{color:rgba(255,255,255,.7);text-decoration:none}.footer-contact a:hover{color:white}.footer-social{display:flex;gap:18px}.footer-social a{font:600 22px var(--font-body);color:white;text-decoration:none}.footer-social a:hover{color:var(--color-gold)}.footer-copy{font-size:11px}@media(max-width:900px){.site-footer{align-items:center;gap:22px}.footer-contact{align-items:center}}
+
+.footer-logo{display:block;width:80px;height:auto;filter:brightness(0) invert(1)}
+
