@@ -100,3 +100,82 @@
   opacity: .92;
   box-shadow: 0 10px 25px rgba(168,134,80,.25);
 }
+/* ORIGINAL GIFT VOUCHER IMAGE */
+.gift-voucher-image {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gift-voucher-image img {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 20px 55px rgba(48,43,39,.12);
+}
+
+/* GIFT VOUCHER FAN */
+.gift-voucher-fan {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 1.4;
+  margin: 0 auto;
+}
+
+.gift-voucher-fan img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 90%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 20px 55px rgba(48,43,39,.16);
+  transform-origin: center bottom;
+  transition: transform .35s ease;
+}
+
+.voucher-back-left {
+  z-index: 1;
+  transform: translate(-50%, -50%) rotate(-12deg);
+}
+
+.voucher-back-right {
+  z-index: 2;
+  transform: translate(-50%, -50%) rotate(12deg);
+}
+
+.voucher-front {
+  z-index: 3;
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+
+.gift-voucher-fan:hover .voucher-back-left {
+  transform: translate(-54%, -50%) rotate(-16deg);
+}
+
+.gift-voucher-fan:hover .voucher-back-right {
+  transform: translate(-46%, -50%) rotate(16deg);
+}
+
+@media(max-width:600px) {
+  .gift-voucher-fan {
+    max-width: 100%;
+    aspect-ratio: 1.25;
+  }
+
+  .gift-voucher-fan img {
+    width: 88%;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .gift-voucher-fan img {
+    transition: none;
+  }
+}

@@ -9,10 +9,10 @@ import { Component } from '@angular/core';
         <div class="gift-content">
           <span class="gift-eyebrow">KOZMETIKA ELITE</span>
           <h2>Darčekové poukážky</h2>
-          <p class="gift-subtitle">Darujte krásu a chvíle oddychu</p>
+          
           <p class="gift-description">
-            Potešte svojich blízkych darčekovou poukážkou na kozmetické
-            ošetrenia v Kozmetika Elite. Vhodný darček na každú príležitosť.
+          Darujte krásu a chvíle oddychu a otešte svojich blízkych darčekovou poukážkou na kozmetické
+            ošetrenia v Kozmetickom salóne Elite. Vhodný darček na každú príležitosť.
           </p>
           <a href="#contact" class="gift-button">MÁM ZÁUJEM O POUKÁŽKU</a>
         </div>

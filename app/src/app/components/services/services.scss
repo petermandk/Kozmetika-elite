@@ -42,3 +42,70 @@
 
 
 
+
+/* STATIC SERVICE CARDS */
+.elite-services-grid {
+  align-items: stretch;
+}
+
+.elite-category {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.elite-category-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 38px 34px 24px;
+}
+
+.elite-category-header h3 {
+  margin: 0 0 14px;
+}
+
+.elite-category-header p {
+  font: 400 13px/1.9 var(--font-body);
+  color: var(--color-muted);
+  margin: 0;
+}
+
+.elite-category-body {
+  margin-top: 0;
+  border-top: 1px solid rgba(168,134,80,.2);
+}
+
+@media(max-width:600px) {
+  .elite-category-header {
+    padding: 32px 28px 24px;
+  }
+}
+
+/* UNIFIED SERVICE CARD HEADERS */
+.elite-category-header {
+  min-height: 240px;
+  box-sizing: border-box;
+}
+
+.elite-category-body {
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .elite-category-header {
+    min-height: 220px;
+  }
+}
+
+/* STATIC SERVICE CARD HOVER DISABLED */
+.elite-category,
+.elite-category:hover {
+  transform: none !important;
+  box-shadow: none !important;
+  border-color: rgba(168,134,80,.25) !important;
+}
+
+.elite-category {
+  transition: none !important;
+}

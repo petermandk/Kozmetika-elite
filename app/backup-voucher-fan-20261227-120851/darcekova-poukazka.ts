@@ -17,10 +17,12 @@ import { Component } from '@angular/core';
           <a href="#contact" class="gift-button">MÁM ZÁUJEM O POUKÁŽKU</a>
         </div>
 
-        <div class="gift-voucher">
-          <span>KOZMETIKA ELITE</span>
-          <strong>DARČEKOVÁ POUKÁŽKA</strong>
-          <small>KRÁSA · STAROSTLIVOSŤ · RELAX</small>
+        <div class="gift-voucher-image">
+          <img
+            src="images/voucher.jpg"
+            alt="Darčeková poukážka Kozmetika Elite"
+            loading="lazy"
+          >
         </div>
       </div>
     </section>
