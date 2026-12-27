@@ -242,3 +242,15 @@
 
 
 
+
+/* ELITE CONTACT PHONE ICON */
+.location-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.location-phone i {
+  color: var(--color-gold);
+  font-size: 14px;
+}

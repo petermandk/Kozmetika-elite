@@ -3,8 +3,15 @@
     <a class="brand" href="#home" (click)="closeMobileMenu()"><img src="/images/logo.svg" alt="Kozmetika Elite" class="brand-logo"></a>
     <nav class="desktop-nav" aria-label="Hlavna navigacia">
       <a href="#about">O nás</a><a href="#services">Služby</a><a href="#gallery">Galéria</a><a href="#blog">Poradňa</a><a href="#faq">FAQ</a><a href="#contact">Kontakt</a>
-      <a class="booking-button" href="#contact">Objednať sa</a>
+      <div class="header-cta-group">
+  <a class="booking-button" href="#contact">Objednať sa</a>
+  <a class="header-phone" href="tel:+421918498093" aria-label="Zavolať Kozmetika Elite na číslo +421 918 498 093">
+  <i class="fa-solid fa-phone" aria-hidden="true"></i>
+  <span>+421 918 498 093</span>
+</a>
+</div>
     </nav>
+    
     <div class="header-social"><a href="https://www.facebook.com/kozmetikaelite/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><a href="https://www.instagram.com/kozmetikaelite" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="https://youtu.be/PCBwWmH4Ovw?si=9lJ0GgU5V1lJTDcq" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></div>
     <button class="mobile-menu-toggle" type="button" [attr.aria-expanded]="mobileMenuOpen()" aria-controls="mobile-navigation" aria-label="Otvoriť navigáciu" (click)="toggleMobileMenu()"><span></span><span></span><span></span></button>
   </div>

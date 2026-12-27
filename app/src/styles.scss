@@ -278,3 +278,134 @@ body:has(.hero-dark) .site-header.scrolled .header-social a:focus-visible {
 .blog-carousel {
   overflow: visible;
 }
+
+/* ELITE HEADER INTERACTION SYSTEM */
+body:has(.hero-dark) .site-header:not(.scrolled) .header-cta-group .header-phone,
+body:has(.hero-dark) .site-header:not(.scrolled) .header-cta-group .header-phone:visited {
+  color: #302B27 !important;
+  background: rgba(250,247,242,.94) !important;
+}
+
+body:has(.hero-dark) .site-header:not(.scrolled) .header-phone:hover,
+body:has(.hero-dark) .site-header:not(.scrolled) .header-phone:focus-visible {
+  color: #8F7041 !important;
+  background: #FAF7F2;
+}
+
+.site-header.scrolled .header-phone {
+  color: #302B27 !important;
+  background: rgba(168,134,80,.08);
+}
+
+.site-header.scrolled .header-phone:hover,
+.site-header.scrolled .header-phone:focus-visible {
+  color: #A88650 !important;
+  background: rgba(168,134,80,.15);
+}
+
+/* Transparent header navigation */
+body:has(.hero-dark) .site-header:not(.scrolled)
+.desktop-nav a:not(.booking-button):hover,
+body:has(.hero-dark) .site-header:not(.scrolled)
+.desktop-nav a:not(.booking-button):focus-visible,
+body:has(.hero-dark) .site-header:not(.scrolled)
+.header-social a:hover,
+body:has(.hero-dark) .site-header:not(.scrolled)
+.header-social a:focus-visible {
+  color: #D6B780 !important;
+}
+
+/* Sticky header navigation */
+.site-header.scrolled .desktop-nav a:not(.booking-button):hover,
+.site-header.scrolled .desktop-nav a:not(.booking-button):focus-visible,
+.site-header.scrolled .header-social a:hover,
+.site-header.scrolled .header-social a:focus-visible {
+  color: #A88650 !important;
+}
+
+/* ELITE HEADER CTA FINAL */
+.site-header .header-cta-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.site-header .header-cta-group .booking-button,
+.site-header .header-cta-group .header-phone {
+  min-height: 52px;
+  height: 52px;
+  padding: 0 24px;
+  border-radius: 10px !important;
+  box-sizing: border-box;
+  font: 500 12px var(--font-body) !important;
+  letter-spacing: .12em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.site-header .header-cta-group .header-phone {
+  background: rgba(250,247,242,.94) !important;
+  color: #302B27 !important;
+  border: 1px solid rgba(168,134,80,.25);
+  text-transform: none;
+  letter-spacing: .02em;
+}
+
+.site-header .header-cta-group .header-phone i {
+  color: #A88650 !important;
+  font-size: 17px;
+  margin-right: 8px;
+}
+
+.site-header .header-cta-group .header-phone:hover {
+  background: #FAF7F2 !important;
+  color: #8F7041 !important;
+}
+
+@media(max-width:900px) {
+  .site-header .header-cta-group {
+    display: none;
+  }
+}
+
+/* ELITE PHONE TEXT CONTRAST FINAL */
+body:has(.hero-dark) .site-header:not(.scrolled)
+.header-cta-group .header-phone,
+body:has(.hero-dark) .site-header:not(.scrolled)
+.header-cta-group .header-phone span {
+  color: #302B27 !important;
+}
+
+body:has(.hero-dark) .site-header:not(.scrolled)
+.header-cta-group .header-phone:hover,
+body:has(.hero-dark) .site-header:not(.scrolled)
+.header-cta-group .header-phone:hover span {
+  color: #8F7041 !important;
+}
+
+/* ELITE UNIFIED HEADER CTA ANIMATION */
+.site-header .header-cta-group .booking-button,
+.site-header .header-cta-group .header-phone {
+  transition: transform .3s ease, box-shadow .3s ease !important;
+  transform: translateY(0) !important;
+}
+
+.site-header .header-cta-group .booking-button:hover,
+.site-header .header-cta-group .header-phone:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 22px rgba(48,43,39,.12) !important;
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .site-header .header-cta-group .booking-button,
+  .site-header .header-cta-group .header-phone {
+    transition: none !important;
+  }
+
+  .site-header .header-cta-group .booking-button:hover,
+  .site-header .header-cta-group .header-phone:hover {
+    transform: none !important;
+  }
+}
