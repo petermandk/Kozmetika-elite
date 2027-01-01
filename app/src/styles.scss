@@ -29,7 +29,7 @@ $gold:#a88650;
 .blog-card p{margin:0 0 30px}
 .blog-card a{margin-top:auto;color:var(--color-gold);font:500 11px var(--font-body);letter-spacing:.12em;text-decoration:none}
 .blog-card a:focus-visible{outline:2px solid var(--color-gold);outline-offset:4px}
-@media(max-width:900px){.blog-section{padding:80px 24px}.blog-grid{grid-template-columns:1fr}}
+@media(max-width:900px){.blog-section{padding:80px 24px}.blog-grid:not(.blog-carousel-track){grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.blog-card{transition:none}.blog-card:hover{transform:none}}
 
 /* ELITE DESIGN SYSTEM V1 */
@@ -407,5 +407,50 @@ body:has(.hero-dark) .site-header:not(.scrolled)
   .site-header .header-cta-group .booking-button:hover,
   .site-header .header-cta-group .header-phone:hover {
     transform: none !important;
+  }
+}
+
+/* ELITE FLOATING CONTACT BUTTON */
+.elite-floating-contact {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 22px;
+  border-radius: 50px;
+  background: #a88650;
+  color: #fff;
+  text-decoration: none;
+  font: 500 12px Poppins, sans-serif;
+  letter-spacing: .08em;
+  box-shadow: 0 8px 25px rgba(48,43,39,.2);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.elite-floating-contact:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(48,43,39,.25);
+}
+
+.elite-floating-contact i {
+  font-size: 17px;
+}
+
+@media (max-width: 600px) {
+  .elite-floating-contact {
+    right: 16px;
+    bottom: 16px;
+    padding: 14px 18px;
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .elite-floating-contact {
+    transition: none;
   }
 }
