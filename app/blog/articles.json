@@ -1,46 +1,202 @@
 [
-    {
-        "sections":  [
-                         {
-                             "text":  "Domáca starostlivosť je základom zdravej pokožky. Pravidelné jemné čistenie, hydratácia a každodenná ochrana pred UV žiarením pomáhajú udržiavať pleť v dobrej kondícii. Profesionálne kozmetické ošetrenia môžu domácu starostlivosť vhodne dopĺňať, napríklad dôkladnejším čistením, exfoliáciou či cielenou hydratáciou podľa potrieb pokožky.",
-                             "heading":  "Stačí iba domáca starostlivosť?"
-                         },
-                         {
-                             "text":  "Pri výraznom akné, pretrvávajúcom začervenaní, podráždení alebo iných kožných ťažkostiach je vhodné konzultovať stav pokožky s dermatológom.",
-                             "heading":  "Kedy sa poradiť s odborníkom?"
-                         }
-                     ],
-        "slug":  "ako-casto-chodit-na-kozmetiku",
-        "relatedServiceTitle":  "Hĺbkové čistenie pleti",
-        "description":  "Zistite, ako často absolvovať profesionálne kozmetické ošetrenie a prečo závisí správny interval od typu a potrieb pleti.",
-        "relatedService":  "../sluzby/hlbkove-cistenie-pleti.html",
-        "title":  "Ako často chodiť na kozmetiku?",
-        "intro":  "Pravidelná kozmetická starostlivosť pomáha udržiavať pleť v dobrom stave. Pri bežnej starostlivosti sa odporúča návšteva kozmetického salónu približne raz mesačne. Ideálna frekvencia však závisí od typu pleti, jej aktuálneho stavu a zvoleného ošetrenia."
-    },
-    {
-        "sections":  [
-                         {
-                             "text":  "Suchá, mastná, citlivá alebo problematická pleť môže vyžadovať odlišný prístup. Pred ošetrením je vhodné zhodnotiť jej aktuálny stav.",
-                             "heading":  "Začnite posúdením pleti"
-                         },
-                         {
-                             "text":  "Čistiace ošetrenia sa zameriavajú najmä na nečistoty a povrch pokožky. Hydratačné procedúry podporujú komfort a starostlivosť o kožnú bariéru. Výber závisí od individuálnych potrieb.",
-                             "heading":  "Čistenie alebo hydratácia?"
-                         },
-                         {
-                             "text":  "Prístrojové technológie majú rôzne účely a obmedzenia. Vhodnosť závisí od použitého zariadenia, stavu pleti, kontraindikácií a očakávaní.",
-                             "heading":  "Kedy zvoliť prístrojové ošetrenie?"
-                         },
-                         {
-                             "text":  "Pomáha stanoviť realistické očakávania, vybrať vhodný postup a upozorniť na situácie, keď ošetrenie nie je vhodné.",
-                             "heading":  "Prečo je konzultácia dôležitá?"
-                         }
-                     ],
-        "slug":  "ako-si-vybrat-osetrenie-pleti",
-        "relatedServiceTitle":  "Diagnostika pleti",
-        "description":  "Neviete, ktoré kozmetické ošetrenie je pre vás vhodné? Spoznajte rozdiely medzi čistením, hydratáciou a prístrojovou starostlivosťou.",
-        "relatedService":  "../sluzby/diagnostika-pleti.html",
-        "title":  "Ako si vybrať správne ošetrenie pleti?",
-        "intro":  "Pri výbere ošetrenia nie je najdôležitejší názov procedúry, ale aktuálny stav vašej pokožky a výsledok, ktorý chcete dosiahnuť."
-    }
+  {
+    "sections": [
+      {
+        "text": "Domáca starostlivosť je základom zdravej pokožky. Pravidelné jemné čistenie, hydratácia a každodenná ochrana pred UV žiarením pomáhajú udržiavať pleť v dobrej kondícii. Profesionálne kozmetické ošetrenia môžu domácu starostlivosť vhodne dopĺňať, napríklad dôkladnejším čistením, exfoliáciou či cielenou hydratáciou podľa potrieb pokožky.",
+        "heading": "Stačí iba domáca starostlivosť?"
+      },
+      {
+        "text": "Pri výraznom akné, pretrvávajúcom začervenaní, podráždení alebo iných kožných ťažkostiach je vhodné konzultovať stav pokožky s dermatológom.",
+        "heading": "Kedy sa poradiť s odborníkom?"
+      }
+    ],
+    "slug": "ako-casto-chodit-na-kozmetiku",
+    "relatedServiceTitle": "Hĺbkové čistenie pleti",
+    "description": "Zistite, ako často absolvovať profesionálne kozmetické ošetrenie a prečo závisí správny interval od typu a potrieb pleti.",
+    "relatedService": "../sluzby/hlbkove-cistenie-pleti.html",
+    "title": "Ako často chodiť na kozmetiku?",
+    "intro": "Pravidelná kozmetická starostlivosť pomáha udržiavať pleť v dobrom stave. Pri bežnej starostlivosti sa odporúča návšteva kozmetického salónu približne raz mesačne. Ideálna frekvencia však závisí od typu pleti, jej aktuálneho stavu a zvoleného ošetrenia."
+  },
+  {
+    "sections": [
+      {
+        "text": "Suchá, mastná, citlivá alebo problematická pleť môže vyžadovať odlišný prístup. Pred ošetrením je vhodné zhodnotiť jej aktuálny stav.",
+        "heading": "Začnite posúdením pleti"
+      },
+      {
+        "text": "Čistiace ošetrenia sa zameriavajú najmä na nečistoty a povrch pokožky. Hydratačné procedúry podporujú komfort a starostlivosť o kožnú bariéru. Výber závisí od individuálnych potrieb.",
+        "heading": "Čistenie alebo hydratácia?"
+      },
+      {
+        "text": "Prístrojové technológie majú rôzne účely a obmedzenia. Vhodnosť závisí od použitého zariadenia, stavu pleti, kontraindikácií a očakávaní.",
+        "heading": "Kedy zvoliť prístrojové ošetrenie?"
+      },
+      {
+        "text": "Pomáha stanoviť realistické očakávania, vybrať vhodný postup a upozorniť na situácie, keď ošetrenie nie je vhodné.",
+        "heading": "Prečo je konzultácia dôležitá?"
+      }
+    ],
+    "slug": "ako-si-vybrat-osetrenie-pleti",
+    "relatedServiceTitle": "Diagnostika pleti",
+    "description": "Neviete, ktoré kozmetické ošetrenie je pre vás vhodné? Spoznajte rozdiely medzi čistením, hydratáciou a prístrojovou starostlivosťou.",
+    "relatedService": "../sluzby/diagnostika-pleti.html",
+    "title": "Ako si vybrať správne ošetrenie pleti?",
+    "intro": "Pri výbere ošetrenia nie je najdôležitejší názov procedúry, ale aktuálny stav vašej pokožky a výsledok, ktorý chcete dosiahnuť."
+  },
+  {
+    "slug": "biorepeelcl3-co-ocakavat",
+    "title": "BioRePeelCl3: Čo očakávať od ošetrenia?",
+    "description": "BioRePeelCl3 je chemický peeling. Zistite, na čo sa používa, pre koho môže byť vhodný a ako sa starať o pleť po ošetrení.",
+    "intro": "BioRePeelCl3 je chemický peeling. Zistite, na čo sa používa, pre koho môže byť vhodný a ako sa starať o pleť po ošetrení.",
+    "sections": [
+      {
+        "text": "BioRePeelCl3 je chemický peeling zameraný na exfoliáciu a zlepšenie vzhľadu pokožky. Pomáha redukovať viditeľnosť drobných nedokonalostí, zjemňovať textúru a rozjasňovať pleť. Výsledky sa môžu líšiť podľa typu pokožky, použitého postupu a individuálnej reakcie.",
+        "heading": "Čo je BioRePeelCl3?"
+      },
+      {
+        "text": "Ošetrenie môže byť zaujímavé pre klientov s mdlou pleťou, nerovnomernou textúrou alebo drobnými povrchovými nedokonalosťami. Nie každá pokožka však peeling dobre toleruje. Pri podráždení, aktívnych kožných ťažkostiach alebo narušenej kožnej bariére môže byť vhodné ošetrenie odložiť.",
+        "heading": "Pre koho môže byť vhodný?"
+      },
+      {
+        "text": "Pred aplikáciou sa posudzuje aktuálny stav pokožky. Následne sa podľa odporúčaného postupu použije peelingový prípravok a zabezpečí vhodná následná starostlivosť. Počas aplikácie môže klient pociťovať jemné štípanie alebo teplo. Intenzita reakcie závisí od citlivosti pleti.",
+        "heading": "Ako prebieha ošetrenie?"
+      },
+      {
+        "text": "Po chemickom peelingu je dôležitá šetrná hydratácia a dôsledná ochrana pred UV žiarením. Bezprostredne po ošetrení sa zvyčajne neodporúča používať ďalšie agresívne exfoliačné prípravky. Presné odporúčania závisia od použitého peelingu a reakcie pokožky.",
+        "heading": "Starostlivosť po peelingu"
+      }
+    ],
+    "relatedService": "../sluzby/biorepeelcl3.html",
+    "relatedServiceTitle": "BioRePeelCl3"
+  },
+  {
+    "slug": "darcekove-poukazky-kozmetika-elite",
+    "title": "Darčekové poukážky Kozmetika Elite",
+    "description": "Darčeková poukážka na kozmetické ošetrenie v Leviciach alebo Želiezovciach. Zistite, ako vybrať vhodný darček a kde sa informovať.",
+    "intro": "Darčeková poukážka na kozmetické ošetrenie v Leviciach alebo Želiezovciach. Zistite, ako vybrať vhodný darček a kde sa informovať.",
+    "sections": [
+      {
+        "text": "Darčeková poukážka na kozmetické ošetrenie je praktickou možnosťou pre ľudí, ktorí chcú svojim blízkym venovať profesionálnu starostlivosť o pleť. Konkrétne ošetrenie je vhodné vybrať podľa potrieb a preferencií obdarovaného.",
+        "heading": "Darček, ktorý ponúka možnosť výberu"
+      },
+      {
+        "text": "Ak nepoznáte typ pokožky obdarovaného, nemusí byť vhodné vopred vyberať intenzívny peeling alebo prístrojový zákrok. Rozumnejšou voľbou môže byť konzultácia alebo ošetrenie zvolené po posúdení pleti. Tak sa znižuje riziko nevhodného výberu.",
+        "heading": "Aké ošetrenie vybrať?"
+      },
+      {
+        "text": "Kozmetika Elite pôsobí v Leviciach a Želiezovciach. Pred zakúpením poukážky odporúčame overiť dostupnosť konkrétneho ošetrenia, možnosti využitia a podmienky platnosti. Nie všetky procedúry musia byť vhodné pre každého klienta.",
+        "heading": "Kde možno poukážku využiť?"
+      },
+      {
+        "text": "Ak máte záujem o darčekovú poukážku, kontaktujte Kozmetika Elite prostredníctvom kontaktného formulára alebo telefonicky na čísle +421 918 498 093. Radi vám poskytneme informácie o aktuálnych možnostiach a podmienkach.",
+        "heading": "Ako sa informovať?"
+      }
+    ],
+    "relatedService": "../sluzby/kozmeticka-konzultacia.html",
+    "relatedServiceTitle": "Kozmetick&#225; konzult&#225;cia"
+  },
+  {
+    "slug": "exozomy-a-pdrn",
+    "title": "Exozómy a PDRN v kozmetike",
+    "description": "Čo sú exozómy a PDRN, prečo sa o nich hovorí v estetickej starostlivosti a čo je potrebné vedieť o ich účinnosti a bezpečnosti?",
+    "intro": "Čo sú exozómy a PDRN, prečo sa o nich hovorí v estetickej starostlivosti a čo je potrebné vedieť o ich účinnosti a bezpečnosti?",
+    "sections": [
+      {
+        "text": "Exozómy sú malé častice uvoľňované bunkami, ktoré sa podieľajú na medzibunkovej komunikácii. Výskum skúma ich možné využitie v regeneratívnej medicíne a dermatológii. Kozmetické produkty označované ako exozómové však môžu mať rozdielne zloženie, pôvod aj kvalitu. Preto nemožno automaticky predpokladať rovnaké účinky pri všetkých prípravkoch.",
+        "heading": "Čo sú exozómy?"
+      },
+      {
+        "text": "PDRN je označenie pre polydeoxyribonukleotidy, teda fragmenty DNA skúmané v súvislosti s obnovou tkanív. V estetickej starostlivosti sa o nich hovorí najmä v kontexte regenerácie a kvality pokožky. Účinnosť konkrétneho ošetrenia však závisí od prípravku, koncentrácie, spôsobu aplikácie a dostupných klinických dôkazov.",
+        "heading": "Čo znamená PDRN?"
+      },
+      {
+        "text": "Niektoré výskumné výsledky naznačujú potenciál vybraných prípravkov pri podpore obnovy pokožky. Dôkazy však zatiaľ nemožno zovšeobecniť na všetky exozómové a PDRN produkty. Tvrdenia o výraznom omladení, odstránení jaziev alebo trvalej regenerácii je preto potrebné hodnotiť opatrne.",
+        "heading": "Aké výsledky možno očakávať?"
+      },
+      {
+        "text": "Pred ošetrením je dôležité poznať použitý prípravok, jeho pôvod, určenie a spôsob aplikácie. Pri invazívnych postupoch je potrebné odborné zdravotnícke posúdenie. Klienti by mali dostať jasné informácie o možných rizikách, obmedzeniach a realistických očakávaniach.",
+        "heading": "Na čo si dať pozor?"
+      }
+    ],
+    "relatedService": "../sluzby/regeneracne-osetrenia.html",
+    "relatedServiceTitle": "Regeneračn&#233; ošetrenia"
+  },
+  {
+    "slug": "hifu-lifting-pre-koho",
+    "title": "HIFU lifting: Pre koho je vhodný?",
+    "description": "Ako funguje HIFU lifting, na čo sa používa a aké výsledky možno realisticky očakávať pri spevňovaní pokožky?",
+    "intro": "Ako funguje HIFU lifting, na čo sa používa a aké výsledky možno realisticky očakávať pri spevňovaní pokožky?",
+    "sections": [
+      {
+        "text": "HIFU využíva fokusovanú ultrazvukovú energiu na kontrolované pôsobenie v určených vrstvách tkaniva. V estetickej starostlivosti sa používa najmä pri zlepšovaní vzhľadu pokožky so známkami ochabovania. Nejde však o náhradu chirurgického liftingu.",
+        "heading": "Ako funguje HIFU?"
+      },
+      {
+        "text": "HIFU môže byť jednou z možností pri miernej až strednej strate pevnosti pokožky. Vhodnosť závisí od anatomických pomerov, zdravotného stavu, použitého prístroja a očakávaní klienta. Pri výraznom ochabnutí nemusí neinvazívna metóda priniesť požadovaný výsledok.",
+        "heading": "Pre koho môže byť vhodný?"
+      },
+      {
+        "text": "Zmeny vzhľadu pokožky sa môžu vyvíjať postupne počas nasledujúcich týždňov až mesiacov. Výsledok nie je u každého rovnaký a nemožno garantovať konkrétny stupeň spevnenia. Dôležitá je správna indikácia a realistické očakávania.",
+        "heading": "Kedy sa prejaví výsledok?"
+      },
+      {
+        "text": "HIFU je energetické prístrojové ošetrenie, ktoré vyžaduje vhodné nastavenie a odborné vykonanie. Možné nežiaduce reakcie zahŕňajú citlivosť, opuch alebo začervenanie. Pred zákrokom je potrebné posúdiť kontraindikácie a vhodnosť konkrétnej technológie.",
+        "heading": "Bezpečnosť a konzultácia"
+      }
+    ],
+    "relatedService": "../sluzby/hifu-lifting.html",
+    "relatedServiceTitle": "HIFU lifting"
+  },
+  {
+    "slug": "hydrodermabrazia-alebo-cistenie",
+    "title": "Hydrodermabrázia alebo klasické čistenie pleti?",
+    "description": "Porovnajte hydrodermabráziu a klasické kozmetické čistenie pleti. Zistite, v čom sa líšia a kedy môže byť vhodné jednotlivé ošetrenie.",
+    "intro": "Porovnajte hydrodermabráziu a klasické kozmetické čistenie pleti. Zistite, v čom sa líšia a kedy môže byť vhodné jednotlivé ošetrenie.",
+    "sections": [
+      {
+        "text": "Hydrodermabrázia je prístrojové kozmetické ošetrenie, ktoré kombinuje čistenie povrchu pokožky s exfoliáciou a hydratačnou starostlivosťou. Zameriava sa na zjemnenie textúry pleti, odstránenie povrchových nečistôt a podporu jej sviežeho vzhľadu.",
+        "heading": "Čo je hydrodermabrázia?"
+      },
+      {
+        "text": "Klasické kozmetické čistenie zahŕňa viacero krokov prispôsobených typu pokožky. Môže zahŕňať odlíčenie, čistenie, šetrné odstránenie nečistôt a aplikáciu vhodných kozmetických prípravkov. Pri upchatých póroch môže byť podľa stavu pleti potrebný cielenejší postup.",
+        "heading": "Ako funguje klasické čistenie?"
+      },
+      {
+        "text": "Hydrodermabrázia môže byť vhodná pre klientov, ktorí uprednostňujú prístrojovú exfoliáciu a hydratačný charakter ošetrenia. Klasické čistenie ponúka väčšiu flexibilitu pri výbere jednotlivých krokov. Ani jedna metóda však nie je automaticky najlepšia pre každého.",
+        "heading": "Ktoré ošetrenie si vybrať?"
+      },
+      {
+        "text": "Pri citlivej, podráždenej alebo výrazne problematickej pleti je dôležité zohľadniť možné kontraindikácie. Výber ošetrenia by mal vychádzať z aktuálneho stavu pokožky, nie iba z názvu procedúry. Profesionálna konzultácia môže pomôcť určiť vhodný postup.",
+        "heading": "Rozhoduje stav pokožky"
+      }
+    ],
+    "relatedService": "../sluzby/hydrodermabrazia.html",
+    "relatedServiceTitle": "Hydrodermabr&#225;zia"
+  },
+  {
+    "slug": "korejska-kozmetika",
+    "title": "Kórejská kozmetika: Čím sa odlišuje?",
+    "description": "Spoznajte princípy kórejskej kozmetiky, jej dôraz na hydratáciu, ochranu kožnej bariéry a individuálnu starostlivosť o pleť.",
+    "intro": "Spoznajte princípy kórejskej kozmetiky, jej dôraz na hydratáciu, ochranu kožnej bariéry a individuálnu starostlivosť o pleť.",
+    "sections": [
+      {
+        "text": "Kórejská kozmetika je známa dôrazom na pravidelnú starostlivosť, hydratáciu a ochranu pokožky. Namiesto jedného univerzálneho postupu sa jednotlivé produkty vyberajú podľa typu pleti, jej citlivosti a aktuálnych potrieb. Dôležitú úlohu zohráva aj prevencia nadmerného vysušovania a ochrana pred slnečným žiarením.",
+        "heading": "Čo charakterizuje kórejskú kozmetiku?"
+      },
+      {
+        "text": "V kórejskej starostlivosti sa často využívajú jemné čistiace prípravky, hydratačné séra, krémy a produkty s látkami podporujúcimi kožnú bariéru. Medzi známe zložky patria ceramidy, glycerín, kyselina hyalurónová a niacínamid. Vhodnosť konkrétneho produktu však vždy závisí od jeho zloženia a tolerancie pokožky.",
+        "heading": "Aké produkty sa používajú?"
+      },
+      {
+        "text": "Princípy kórejskej kozmetiky možno prispôsobiť rôznym typom pokožky. Citlivá pleť môže vyžadovať jednoduchšiu rutinu bez parfumácie a silných exfoliačných látok. Mastná alebo problematická pleť zasa potrebuje starostlivosť, ktorá nezaťažuje pokožku a rešpektuje jej prirodzenú ochrannú bariéru.",
+        "heading": "Je vhodná pre každý typ pleti?"
+      },
+      {
+        "text": "Profesionálne kozmetické ošetrenie môže dopĺňať každodennú domácu rutinu. V salónoch Kozmetika Elite v Leviciach a Želiezovciach je vhodné najskôr posúdiť stav pokožky a až následne vybrať konkrétne ošetrenie. Ani kvalitná kozmetika totiž nemusí byť vhodná pre každého.",
+        "heading": "Profesionálna a domáca starostlivosť"
+      }
+    ],
+    "relatedService": "../sluzby/klasicke-kozmeticke-osetrenia.html",
+    "relatedServiceTitle": "Klasick&#233; kozmetick&#233; ošetrenia"
+  }
 ]
