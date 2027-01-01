@@ -1,4 +1,4 @@
-﻿name: Deploy Kozmetika Elite
+name: Deploy Kozmetika Elite
 on:
   push:
     branches: [main]
@@ -26,9 +26,6 @@ jobs:
       - name: Install dependencies
         working-directory: app
         run: npm ci
-      - name: Generate blog and sitemap
-        working-directory: app
-        run: node scripts/build-blog.mjs
       - name: Build Angular
         working-directory: app
         run: npx ng build --configuration production --base-href /Kozmetika-elite/
