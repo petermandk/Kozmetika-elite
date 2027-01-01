@@ -1,4 +1,4 @@
-﻿import fs from 'node:fs';
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -221,7 +221,7 @@ function updateSitemap(articles) {
   );
 }
 
-function updateHomeCards(articles) { const p = path.join(appRoot, "src", "app", "app.html"); const html = fs.readFileSync(p, "utf8"); const re = /(<div class="blog-grid">)([\s\S]*?)(<\/div>)/g; const matches = [...html.matchAll(re)]; if (matches.length !== 1) throw new Error("Expected exactly one blog-grid in app.html"); const cards = articles.map(a => `<article class="blog-card"><span>PORADŇA KRÁSY</span><h3>${escapeHtml(a.title)}</h3><p>${escapeHtml(a.description)}</p><a href="blog/${a.slug}.html">ČÍTAŤ ČLÁNOK →</a></article>`).join("\n"); const updated = html.replace(re, (_m, start, _old, end) => `${start}\n${cards}\n${end}`); fs.writeFileSync(p, updated, "utf8"); }
+function updateHomeCards(articles) { const p = path.join(appRoot, "src", "app", "app.html"); const html = fs.readFileSync(p, "utf8"); const re = /(<div class="blog-grid blog-carousel-track"[^>]*>)([\s\S]*?)(<\/div>)/g; const matches = [...html.matchAll(re)]; if (matches.length !== 1) throw new Error("Expected exactly one blog-grid in app.html"); const cards = articles.map(a => `<article class="blog-card"><span>PORADŇA KRÁSY</span><h3>${escapeHtml(a.title)}</h3><p>${escapeHtml(a.description)}</p><a href="blog/${a.slug}.html">ČÍTAŤ ČLÁNOK →</a></article>`).join("\n"); const updated = html.replace(re, (_m, start, _old, end) => `${start}\n${cards}\n${end}`); fs.writeFileSync(p, updated, "utf8"); }
 
 function main() {
   const articles = readJson(dataPath);
