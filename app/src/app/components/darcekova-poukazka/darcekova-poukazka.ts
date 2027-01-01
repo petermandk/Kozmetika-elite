@@ -11,7 +11,7 @@ import { Component } from '@angular/core';
           <h2>Darčekové poukážky</h2>
           
           <p class="gift-description">
-          Darujte krásu a chvíle oddychu a otešte svojich blízkych darčekovou poukážkou na kozmetické
+          Darujte krásu a chvíle oddychu a potešte svojich blízkych darčekovou poukážkou na kozmetické
             ošetrenia v Kozmetickom salóne Elite. Vhodný darček na každú príležitosť.
           </p>
           <a href="#contact" class="gift-button">MÁM ZÁUJEM O POUKÁŽKU</a>
